@@ -47,6 +47,7 @@ function detail(p){
  }else btns.append(link('Manuscript ↗',repo(p)+'/blob/main/'+p.file));
  if(p.aixiv)btns.append(link('aiXiv ↗',p.aixiv));
  if(p.repo)btns.append(link('GitHub ↗',repo(p)));
+ if(p.ancillary)btns.append(link('Verification files ↗',repo(p)+'/tree/'+p.release+'/anc'));
  if(p.release)btns.append(link((p.immutable?'Immutable release':'Release')+' ↗',repo(p)+'/releases/tag/'+p.release));
  const ab=make('p',p.abstract);typeset(ab,p.abstract);
  const notes=[];

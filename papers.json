@@ -21,7 +21,12 @@
     "version": 1,
     "pages": 35,
     "abstract": "We bound the cumulative cost of partial information when two observers have the same marginal channel. We associate a positive contraction to an observation and bound the sum of its defects of idempotence along arbitrary sequences of revelations. The bound includes quantum records, with constant $8$ independent of dimension. Under compactness the surviving observations are classical quotients. In an expanding family of homogeneous spaces we turn this qualitative assertion into an additive bound on the entropy of the endpoint at every scale. Applications include mixing at the volume threshold in arbitrary positive local rank, a uniform Gaussian cutoff profile for Brownian motion on arithmetic covers, congruence lifting for all sufficiently large physical targets with a common sampled pair, metric approximation, and almost sure counting down to arbitrarily sparse divergent sums of target volumes along separated physical scales.",
-    "understanding": "none"
+    "understanding": "none",
+    "repo": "observation-costs-and-mixing",
+    "release": "v1.0",
+    "immutable": true,
+    "checks": true,
+    "ancillary": true
   },
   {
     "topic": "Dynamics & PDEs",
@@ -60,7 +65,12 @@
     "version": 1,
     "pages": 9,
     "abstract": "We construct a two-dimensional translation-invariant frustration-free interaction whose periodic gap is of order $(\\log L)^{-2}$ although the spectrum becomes dense in $[0,2]$ in every momentum sector. A second example has strictly positive splitting of a collapsing band separated from the rest of the spectrum along prime side lengths and along suitable composite sizes. These constructions disprove two conjectures of Masaoka, Soejima and Watanabe in their finite-volume formulation. More generally, on a fixed interval every limit of a computable rational sequence occurs as a limiting periodic gap. A single model can approach zero with no computable modulus. The interactions are translates of one rational stoquastic projection, with the same unique product vacuum at every size. Two ingredients are a divisor formula for energies and an interval covering property of scalar Schur complements.",
-    "understanding": "none"
+    "understanding": "none",
+    "repo": "periodic-spectral-gap-counterexamples",
+    "release": "v1.0",
+    "immutable": true,
+    "checks": true,
+    "ancillary": true
   },
   {
     "topic": "Quantum & information",
@@ -70,7 +80,12 @@
     "version": 1,
     "pages": 22,
     "abstract": "An entropy table on a set of terminals and a hidden site induces two tables on the terminals. One can attach the site to a fixed terminal, or let each cut choose the cheaper side. We prove a criterion for when the second operation preserves a system of inequalities imposed on all groupings. At any graph facet that admits a quantum violation, the test on quantum inputs reduces exactly to a finite test on symmetric submodular functions. The key is a realization theorem for the entire conditional entropy profile of one site. Every admissible real profile is realized exactly by a finite-dimensional pure state.\n\nFor the static quantum extremal surface minimization rule, the full system of holographic inequalities at a fixed party count transfers from bulk to boundary exactly through four parties. We classify all eight five-party facet types, prove transfer for Ingleton's inequality and find a second threshold, at nine parties, in the cyclic family. We also give a necessary and sufficient contraction criterion for networks with arbitrary submodular interactions. It yields the sharp cost of reproducing a shared bit from bounded-size interactions, and an obstruction to deriving four-party quantum inequalities from a five-party inequality by networks.",
-    "understanding": "none"
+    "understanding": "none",
+    "repo": "entropy-networks-holographic-transfer",
+    "release": "v1.0",
+    "immutable": true,
+    "checks": true,
+    "ancillary": true
   },
   {
     "topic": "Dynamics & PDEs",
@@ -95,7 +110,12 @@
     "version": 1,
     "pages": 13,
     "abstract": "Consider a continuous-time spin system on a square torus. Each site at rate one resamples its symbol uniformly within a class specified by its neighbors and its present symbol. We give a construction with uniform product equilibrium, irreducibility at every large size and spectral gap at least $1/5$. One fixed translation-invariant rule has total-variation cutoff and realizes every probability law on the real line as a subsequential transition profile at a common centering and window. The construction works for any prescribed rational window exponent strictly between $1$ and $3/2$. For limits through all sizes we give an exact computability criterion. Deciding cutoff is $\\Pi^0_3$-complete even for rules with the above gap bound and mixing time of order $L^{3/2}$. The mechanism prescribes a first-passage distribution on an exponentially rare subset of the full configuration space. An estimate for spreading and equilibration makes the time after the first passage negligible.",
-    "understanding": "none"
+    "understanding": "none",
+    "repo": "universal-cutoff-profiles",
+    "release": "v1.0",
+    "immutable": true,
+    "checks": true,
+    "ancillary": true
   },
   {
     "topic": "Dynamics & PDEs",
@@ -120,7 +140,10 @@
     "version": 1,
     "pages": 8,
     "abstract": "We prove a dimension-free compactness principle for log-concave diffusions with bounded Hessian and a common logarithmic Sobolev inequality. A finite list of iterated heat gradients detects every normalized field of bounded energy through the means of its components. The proof minimizes energy among sequences invisible to all these tests. A second application of invisibility, to the positive square root of a tensor reduction, permits use of the information argument of OpenAI. We deduce a matrix observation inequality and uniform convergence of best polynomial approximation on the Dirichlet unit ball, allowing arbitrary log-concave laws with a common logarithmic Sobolev bound. The proof gives no explicit degree bound. We isolate the loss in a weighted divergence estimate and show its coefficient is exact.",
-    "understanding": "none"
+    "understanding": "none",
+    "repo": "log-concave-polynomial-approximation",
+    "release": "v1.0",
+    "immutable": true
   },
   {
     "topic": "Collatz",

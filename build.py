@@ -28,6 +28,7 @@ for i,p in enumerate(papers,1):
     if 'repo' in p:
         repo='https://github.com/Aky-lab/'+p['repo']
         links.append('[GitHub]('+repo+')')
+        if 'release' in p:links.append('[Release]('+repo+'/releases/tag/'+p['release']+')')
     if 'hexagon' in p:
         id=p['hexagon']+'v'+str(p['version'])
         url='https://hexagonmath.org/abs/'+id
