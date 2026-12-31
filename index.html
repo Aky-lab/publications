@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research papers · Akram Younso</title>
+<meta name="description" content="Akram Younso’s mathematical research catalogue. Explore papers on graceful trees, Collatz dynamics, analysis, quantum information and number theory.">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+<script defer src="catalog.js"></script>
+</head><body>
+<header><nav class="wrap"><a class="brand" href="./"><img src="mark.svg" width="36" height="36" alt="">Akram Younso</a>
+<div class="links"><a class="here" href="#papers">Papers</a><button id="bio">About</button><a href="https://github.com/Aky-lab/publications">GitHub <span>↗</span></a></div></nav></header>
+<main class="wrap">
+<section class="hero"><div><div class="over"><i></i> Mathematics</div>
+<h1>Research papers<span>.</span></h1>
+<p id="stats">Publications and working manuscripts</p></div><img src="orbit.svg" class="art" alt=""></section>
+<section id="papers" aria-label="Papers">
+<div id="topics" role="group" aria-label="Filter by topic"></div>
+<div class="tools">
+<label class="search"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="Search papers or keywords" id="query" aria-label="Search papers or keywords"><kbd>/</kbd></label>
+<div class="order"><span>Sort by</span><div class="toggle" role="group" aria-label="Sort papers"><button id="rank">Significance</button><button id="date">Release date <b id="direction">↓</b></button></div></div></div>
+<div class="listHead"><span id="results" role="status"></span><button id="method">How ranking works <span>ⓘ</span></button></div>
+<div id="list"><p>Loading papers…</p></div>
+<noscript><a href="https://github.com/Aky-lab/publications#catalogue">Read the catalogue on GitHub</a></noscript>
+</section>
+<footer><span>Akram Younso · Research archive</span><a href="https://orcid.org/0009-0006-1344-0197">ORCID ↗</a><a href="mailto:AkramYounso@protonmail.com">Contact ↗</a><a href="#">Back to top ↑</a></footer>
+</main>
+<dialog id="modal" aria-labelledby="modalName"><div class="inside"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div id="contents"></div></div></dialog>
+<template id="about"><div class="over">About the archive</div><h2 id="modalName">Akram Younso</h2>
+<p>I direct an independent mathematical research project and serve as its contact. AI agents developed the mathematical arguments and drafted the papers. Each Hexagon entry records the reported extent of human checking. Publication in a preprint archive does not establish peer review.</p>
+<h3>Verification</h3><p>Open a paper to find available sources, certificates, scripts and releases. A Lean link indicates formal material. The repository explains which statements it covers.</p>
+<h3>Research support</h3><p>I welcome support from AI laboratories for model access and computing time to extend these results and verify more of the mathematics formally.</p>
+<div class="actions"><a href="mailto:AkramYounso@protonmail.com">Email Akram ↗</a><a href="https://orcid.org/0009-0006-1344-0197">ORCID ↗</a></div></template>
+<template id="ranking"><div class="over">Catalogue guide</div><h2 id="modalName">How ranking works</h2>
+<p>Significance is an editorial judgment about the reach of a result, the problem it addresses and the scope for using its methods elsewhere. It is independent of citations, publication status and proof verification.</p>
+<p>The number on each paper is its position in the full ranking. Filtering keeps those numbers. Release date uses the first Hexagon publication, or the first public file commit for GitHub manuscripts. Click Release date again to reverse the order. Revisions retain their original release date.</p></template>
+</body></html>
