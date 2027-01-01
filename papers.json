@@ -29,6 +29,20 @@
     "ancillary": true
   },
   {
+    "title": "Flag Recovery, Entropy Thresholds and Congruence Lifting in Higher Rank",
+    "abstract": "We prove an entropy threshold for spherical walks on finite building quotients and a joint lifting and approximation theorem on higher-rank arithmetic quotients. The common step is to recover a flag from partial observations. At a wall of the Cartan chamber, independent continuations reveal an active subspace of the original flag. We show why this rules out a positive entropy loss below the volume threshold. For finite quotients of the building of $\\mathrm{SL}_d$ with $d\\ge3$, uniform tightness of the centered information suffices. On frame spaces we use concentration from an auxiliary action to obtain a power saving above the threshold given by the congruence index times the reciprocal transverse volume. A single typical sample even permits separate lifts for every direction and rotation in a polynomially growing range of Cartan lengths.",
+    "pages": 31,
+    "topic": "Dynamics & PDEs",
+    "date": "2027-01-01T17:12:38Z",
+    "repo": "higher-rank-flag-recovery",
+    "release": "v1.0",
+    "immutable": true,
+    "file": "paper.pdf",
+    "checks": true,
+    "lean": true,
+    "aixiv": "https://aixiv.science/abs/aixiv.270101.000034"
+  },
+  {
     "topic": "Dynamics & PDEs",
     "title": "A Complete Classification of Smooth Mather Quotients",
     "date": "2026-12-31T14:08:13.327Z",
@@ -41,6 +55,20 @@
     "release": "v1.3",
     "immutable": true,
     "lean": true
+  },
+  {
+    "title": "From Local Energy Densities to Mass Gaps and Quadratic Dispersion Bounds",
+    "abstract": "Locality puts a geometric constraint on how a conserved density can act on low energy states. We derive two consequences from one wave equation argument. In a relativistic theory with a local energy density, a vacuum threshold $m$ in the connected two-point function of that density forces a full energy gap of at least $m/2$. The factor is attained by a free massive scalar field. On a translation invariant quantum spin lattice the same argument gives local upper quadratic supports for excitation thresholds, under a gap assumption on the density alone. In particular, in a frustration-free vacuum representation the bottom of the positive energy spectrum is quadratically soft at every gapless momentum, including within suitable invariant sectors. In those sectors the square root of the lower edge is globally Lipschitz. This is an infinite volume assertion. It does not require an isolated particle pole. With a unique spatially invariant vector up to scale, a gapless Hamiltonian and a gapped density force the positive spectrum to accumulate at zero at every momentum, even for a degenerate ground space.",
+    "pages": 9,
+    "topic": "Quantum & information",
+    "date": "2027-01-01T17:12:38Z",
+    "repo": "local-energy-spectral-gaps",
+    "release": "v1.0",
+    "immutable": true,
+    "file": "paper.pdf",
+    "checks": true,
+    "lean": true,
+    "aixiv": "https://aixiv.science/abs/aixiv.270101.000035"
   },
   {
     "topic": "Dynamics & PDEs",
@@ -103,6 +131,20 @@
     "immutable": true,
     "checks": true,
     "ancillary": true
+  },
+  {
+    "title": "Rigidity from Thin Orbit Averages on the Circle and Spaces of Lattices",
+    "abstract": "Two nearby points can be distinguished by observations taken at times when their separation first becomes macroscopic. We show that a thin set of such times suffices for rigidity in two settings. For two independent integer multiplications of the circle, every atomless invariant probability with joint spectral densities growing at most as a subunit power of the logarithm near the trivial character for each centered trigonometric test is Lebesgue. A more general criterion tests only the mass of shrinking spectral rectangles and allows singular spectra. For every point outside a countable set, some limit of the prescribed strip averages contains at least half Lebesgue measure. In the opposite direction we locate large fluctuations on logarithmically thick strips at almost every point of any hypothetical singular atomless example. For a full diagonal action on a space of lattices, complete convergence of wall averages forces homogeneity. In dimension three it forces a compact diagonal orbit or Haar measure.",
+    "pages": 9,
+    "topic": "Dynamics & PDEs",
+    "date": "2027-01-01T17:12:38Z",
+    "repo": "thin-orbit-rigidity",
+    "release": "v1.0",
+    "immutable": true,
+    "file": "paper.pdf",
+    "checks": true,
+    "lean": true,
+    "aixiv": "https://aixiv.science/abs/aixiv.270101.000037"
   },
   {
     "topic": "Dynamics & PDEs",
@@ -177,6 +219,20 @@
     "immutable": true,
     "lean": true,
     "checks": true
+  },
+  {
+    "title": "Prescribing Zero in Alpha-Labelings of Long Tree Subdivisions",
+    "abstract": "Replace the $k$ edges of any tree by paths of independently prescribed lengths, all at least $2^{31}k^6$. Every vertex of the resulting tree can receive zero in an alpha-labeling, including a vertex inside a replacement path. For a prescribed original vertex, $2^{22}k^6$ suffices. We construct paths on interleaved integer intervals, control the positions and lengths of their free ends, and join the prescribed pairs without a bound on the ratio of lengths. A finite enumeration in the even-sum matching lemma is part of the proof.",
+    "pages": 18,
+    "topic": "Graceful trees",
+    "date": "2027-01-01T17:13:50Z",
+    "repo": "prescribed-zero-subdivisions",
+    "release": "v1.0",
+    "immutable": true,
+    "file": "paper.pdf",
+    "checks": true,
+    "lean": true,
+    "aixiv": "https://aixiv.science/abs/aixiv.270101.000036"
   },
   {
     "title": "Spectral Capacity and the Determinant Inequality for Integral Group Rings",
@@ -312,6 +368,20 @@
     "release": "v1.1",
     "immutable": true,
     "lean": true
+  },
+  {
+    "title": "An Exact Criterion for Permutation Displacements with Frequent Extremes",
+    "abstract": "We characterize the displacement multisets of permutations of a finite interval when both extreme displacements occur sufficiently often. For extremes $-q$ and $v$ and width $Q=q+v$, the test uses the first moment and a family of paths on just $Q$ residues. The paths need at most $qv$ steps in total. If every present interior displacement occurs at least $qv$ times, the path condition reduces to one divisibility test. The total step bound is attained for every even width at least six. A constructive proof separates the bounded routing problem from an arbitrarily large collection of interval rotations.",
+    "pages": 4,
+    "topic": "Others",
+    "date": "2027-01-01T17:12:39Z",
+    "repo": "permutation-displacements",
+    "release": "v1.0",
+    "immutable": true,
+    "file": "paper.pdf",
+    "checks": true,
+    "lean": true,
+    "aixiv": "https://aixiv.science/abs/aixiv.270101.000038"
   },
   {
     "topic": "Graceful trees",
