@@ -77,14 +77,17 @@
     "abstract": "Every algebraic number of degree $d\\ge3$ that is not a root of unity satisfies $  \\log M(\\alpha)\\ge 0.336592112734  \\left(\\frac{\\log\\log d}{\\log d}\\right)^3 . $ We use the Gram inequality for a difference of two logarithmic kernels, together with prime resultants. A finite interval calculation covers the intermediate degrees and explicit prime estimates control the entire tail. The same inequality recovers Louboutin's asymptotic constant $9/4$. We prove that arbitrary nonnegative prime weights and summable nonnegative Fourier coefficients cannot improve that constant in this inequality.",
     "pages": 12,
     "topic": "Number theory",
-    "date": "2027-01-01T16:00:33Z",
+    "date": "2027-01-01T16:23:18.139Z",
     "repo": "mahler-measure",
     "release": "v1.0",
     "immutable": true,
     "file": "paper.pdf",
     "checks": true,
     "verifier": true,
-    "aixiv": "https://aixiv.science/abs/aixiv.270101.000030"
+    "aixiv": "https://aixiv.science/abs/aixiv.270101.000030",
+    "hexagon": "2701.00778",
+    "version": 1,
+    "understanding": "none"
   },
   {
     "topic": "Quantum & information",
@@ -180,14 +183,17 @@
     "abstract": "Let $A$ be a rectangular integer group-ring matrix over any discrete group. If the spectrum of $A^*A$ has logarithmic capacity less than one, the kernel has rational von Neumann dimension and the Fuglede--Kadison determinant with the kernel omitted is at least one. This includes every matrix of norm less than two. The proof combines a small integral polynomial with the norm lower bound for nonzero integral matrices. For torsion-free groups a cyclic orbit formula gives integral formal determinants and forces integral spectral multiplicities under a connected hull hypothesis. In particular every integral group-ring element of norm less than two is zero or a signed group element.",
     "pages": 11,
     "topic": "Analysis & probability",
-    "date": "2027-01-01T16:00:33Z",
+    "date": "2027-01-01T16:23:22.182Z",
     "repo": "spectral-capacity",
     "release": "v1.0",
     "immutable": true,
     "file": "paper.pdf",
     "checks": true,
     "verifier": true,
-    "aixiv": "https://aixiv.science/abs/aixiv.270101.000031"
+    "aixiv": "https://aixiv.science/abs/aixiv.270101.000031",
+    "hexagon": "2701.00779",
+    "version": 1,
+    "understanding": "none"
   },
   {
     "topic": "Collatz",
@@ -337,14 +343,17 @@
     "abstract": "We characterize nonnegative Hermitian permutation forms on three-site Gram matrices by two scalar inequalities and two positive semidefinite blocks of size two, with an explicit rank-two version. At four sites a nonnegative principal-minor inequality has no such Cholesky sum of squares. An exact dual certificate proves the failure in the specified order. In the other direction, the Cholesky cone strictly contains the cone of decomposable witnesses for every local dimension at least three and every number of sites at least three, and for qubits from four sites on.",
     "pages": 7,
     "topic": "Quantum & information",
-    "date": "2027-01-01T16:00:33Z",
+    "date": "2027-01-01T16:23:20.084Z",
     "repo": "werner-witnesses",
     "release": "v1.0",
     "immutable": true,
     "file": "paper.pdf",
     "checks": true,
     "verifier": true,
-    "aixiv": "https://aixiv.science/abs/aixiv.270101.000032"
+    "aixiv": "https://aixiv.science/abs/aixiv.270101.000032",
+    "hexagon": "2701.00780",
+    "version": 1,
+    "understanding": "none"
   },
   {
     "topic": "Collatz",
@@ -454,14 +463,17 @@
     "abstract": "We bound the sum of absolute permutation monomials over a subgroup by the permanent of the full positive semidefinite matrix. We obtain this stronger form of subgroup dominance for regular actions of order at least six, dihedral actions of degree at least nine and the affine line over fields of order at least sixteen. We also give projective and primitive group bounds. The proof compares cycle averages with products of permanents of disjoint pairs and triples. A finite interval computation handles the smallest degrees in these ranges.",
     "pages": 10,
     "topic": "Others",
-    "date": "2027-01-01T16:00:34Z",
+    "date": "2027-01-01T16:23:25.647Z",
     "repo": "permanental-dominance",
     "release": "v1.0",
     "immutable": true,
     "file": "paper.pdf",
     "checks": true,
     "verifier": true,
-    "aixiv": "https://aixiv.science/abs/aixiv.270101.000033"
+    "aixiv": "https://aixiv.science/abs/aixiv.270101.000033",
+    "hexagon": "2701.00781",
+    "version": 1,
+    "understanding": "none"
   },
   {
     "topic": "Number theory",
