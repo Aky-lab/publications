@@ -12,7 +12,7 @@ for p in papers:
     assert p['title'] and p['abstract'] and p['topic']
     datetime.fromisoformat(p['date'].replace('Z','+00:00'))
     if 'hexagon' in p: assert re.fullmatch(r'\d{4}\.\d{5}',p['hexagon'])
-    if 'aixiv' in p: assert p['aixiv'].startswith('https://aixiv.online/abs/')
+    if 'aixiv' in p: assert p['aixiv'].startswith(('https://aixiv.online/abs/', 'https://aixiv.science/abs/'))
     assert p.get('hexagon') or p.get('file')
     assert all(x not in str(p).lower() for x in ['file://','/users/',chr(92)+'users'+chr(92),'.codex','@users.noreply'])
 site='https://aky-lab.github.io/publications/'
@@ -33,7 +33,7 @@ for i,p in enumerate(papers,1):
         id=p['hexagon']+'v'+str(p['version'])
         url='https://hexagonmath.org/abs/'+id
         links.insert(0,'[PDF](https://hexagonmath.org/pdf/'+id+')')
-    else:url=repo+'/blob/main/'+p['file']
+    else:url=repo+'/blob/'+p.get('release','main')+'/'+p['file']
     if 'aixiv' in p:links.append('[aiXiv]('+p['aixiv']+')')
     lines.append(f"| {i} | [{p['title']}]({url}) | {p['topic']} | {p['date'][:10]} | "+' · '.join(links)+' |')
 lines+=['',"""## Research and verification

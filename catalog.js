@@ -44,9 +44,10 @@ function detail(p){
  const btns=make('div',null,'actions');
  if(p.hexagon){
   btns.append(link('Read PDF ↗',address(p,'pdf')),link('Hexagon ↗',address(p)),link('TeX source ↗',address(p,'src')));
- }else btns.append(link('Manuscript ↗',repo(p)+'/blob/main/'+p.file));
+ }else btns.append(link('Manuscript ↗',repo(p)+'/blob/'+(p.release||'main')+'/'+p.file));
  if(p.aixiv)btns.append(link('aiXiv ↗',p.aixiv));
  if(p.repo)btns.append(link('GitHub ↗',repo(p)));
+ if(p.verifier)btns.append(link('Verification script ↗',repo(p)+'/blob/'+p.release+'/verify.py'));
  if(p.ancillary)btns.append(link('Verification files ↗',repo(p)+'/tree/'+p.release+'/anc'));
  if(p.release)btns.append(link((p.immutable?'Immutable release':'Release')+' ↗',repo(p)+'/releases/tag/'+p.release));
  const ab=make('p',p.abstract);typeset(ab,p.abstract);
@@ -64,7 +65,7 @@ function row(p){
  const meta=make('div');meta.append(title,facts);
  const tm=make('time',date(p));tm.dateTime=p.date;
  const type=p.hexagon?'PDF':p.file.split('.').pop().toUpperCase();
- const pdf=link(type+' ↗',p.hexagon?address(p,'pdf'):repo(p)+'/blob/main/'+p.file,'pdf');
+ const pdf=link(type+' ↗',p.hexagon?address(p,'pdf'):repo(p)+'/blob/'+(p.release||'main')+'/'+p.file,'pdf');
  pdf.setAttribute('aria-label',type+' — '+p.title);
  const rank=make('span',String(p.rank).padStart(2,'0'),'num');rank.title='Overall significance rank';
  const arrow=make('span','→','arr');arrow.setAttribute('aria-hidden','true');
